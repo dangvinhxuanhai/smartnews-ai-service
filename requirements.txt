@@ -1,0 +1,8 @@
+# Framework tạo REST API bằng Python.
+fastapi>=0.115,<1.0
+
+# ASGI server chạy ứng dụng FastAPI.
+uvicorn[standard]>=0.30,<1.0
+
+# Thư viện trích xuất nội dung chính từ HTML.
+trafilatura==2.4.0

@@ -1,0 +1,18 @@
+# Môi trường Python: chứa các thư viện đã cài.
+venv/
+.venv/
+
+# Cấu hình cá nhân IntelliJ.
+.idea/
+*.iml
+
+# Cache Python.
+__pycache__/
+*.pyc
+
+# Biến môi trường và thông tin bí mật.
+.env
+.env.*
+
+# Cache kiểm thử.
+.pytest_cache/
